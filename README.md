@@ -15,4 +15,7 @@ You can find:
 - ACID Properties
 - Stored Procedures & Triggers
 
+- InterviewTheroy(MySQL)
+- MySQL_Practice_Queries
+
 ## Learn with example...Practice with example
