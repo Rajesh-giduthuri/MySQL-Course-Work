@@ -14,8 +14,8 @@ You can find:
 - Views
 - ACID Properties
 - Stored Procedures & Triggers
-
 - InterviewTheroy(MySQL)
 - MySQL_Practice_Queries
+- Restaurant_Table_Reservation_System_MySQL_Project
 
 ## Learn with example...Practice with example
