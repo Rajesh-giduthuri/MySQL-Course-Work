@@ -8,7 +8,7 @@ Types :
 - Ensures that a value must be provided.
 Syntax: 
 CREATE TABLE table_name (
-    column_name datatype UNIQUE
+    column_name datatype NOT NULL
 );
 
 2. UNIQUE
